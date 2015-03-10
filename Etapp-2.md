@@ -5,4 +5,4 @@ Etapiks 2 esitame:
 * Andmete küsimine andmebaasist sh JOIN
 * Agregeeritud andmete esitamine
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (js muudab lehe sisu vastavalt sellele, millist nuppu kasutaja vajutab)
-* HTML ja CSS on kohtivad ning teineteisest eraldatud
+* HTML ja CSS on kehtivad ning teineteisest eraldatud
