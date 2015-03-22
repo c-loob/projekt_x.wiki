@@ -1,4 +1,4 @@
 Kolmandaks etapiks esitame:
 
-Facebookiga autentimine
+Facebookiga autentimine<br>
 AJAX-i kasutamine
