@@ -47,6 +47,7 @@ Kuna tegu on Consider Fixing tüüpi veaga, siis esialgu me seda ei teinud, kuna
 
 *Minify JavaScript - Minify JavaScript for the following resources to reduce their size by 1.1KiB (1% reduction).
 Minifying https://fbstatic-a.akamaihd.net/rsrc.php/v2/yP/r/q1zvwXbmwxb.js could save 1.1KiB (1% reduction) after compression.
+
 Kuna minimeerimise tulemusena võidaksime vaid 1% js faili mahust, siis ei pidanud oluliseks selle tegemist.
 
 Pärast optimeerimist: 87 / 100 Suggestions Summary
