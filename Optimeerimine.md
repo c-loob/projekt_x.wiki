@@ -50,3 +50,4 @@ Minifying https://fbstatic-a.akamaihd.net/rsrc.php/v2/yP/r/q1zvwXbmwxb.js could 
 Kuna minimeerimise tulemusena võidaksime vaid 1% js faili mahust, siis ei pidanud oluliseks selle tegemist.
 
 Pärast optimeerimist: 87 / 100 Suggestions Summary
+
