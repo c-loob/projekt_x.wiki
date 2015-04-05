@@ -1,4 +1,4 @@
-Etapiks 4 esitame:
+*Etapiks 4 esitame:*
 Data push
 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
 Optimeerimine
