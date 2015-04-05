@@ -43,6 +43,7 @@ http://projektvol2.cloudapp.net/kood/scripts.js (expiration not specified)
 http://projektvol2.cloudapp.net/kood/send_sse.js (expiration not specified)
 http://projektvol2.cloudapp.net/kood/styles.css (expiration not specified)
 http://connect.facebook.net/en_US/sdk.js (20 minutes)
+
 Kuna tegu on Consider Fixing tüüpi veaga, siis esialgu me seda ei teinud, kuna järgmiste etappide ajal on projekti mitmeid uusi failitüüpe tulemas ja tegeleb sellega hiljem, ühe korraga.
 
 *Minify JavaScript - Minify JavaScript for the following resources to reduce their size by 1.1KiB (1% reduction).
